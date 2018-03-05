@@ -33,10 +33,6 @@ One function, or action, is triggered by message streams of one or more data rec
 * IBM Cloud Functions
 * IBM Message Hub
 
-## IBM Code technology
-* OpenWhisk
-* Message Hub
-
 ## IBM Code links
 * [What makes serverless architectures so attractive?](https://developer.ibm.com/opentech/2016/09/06/what-makes-serverless-attractive/) - Serverless architectures are one of the hottest trends in cloud computing this year, and for good reason. There are several technical capabilities and business factors coming together to make this approach very compelling from both an application development and deployment cost perspective.
 
